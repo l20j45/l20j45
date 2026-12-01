@@ -8,8 +8,14 @@
     <a href="mailto:Daniel.Rojas.Artiaga@gmail.com">
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
-    <a href="https://twitter.com/l20j45">
-      <img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
+    <a href="https://www.tiktok.com/@lenguajecompa">
+      <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
+    </a>
+    <a href="https://www.instagram.com/lenguajecompa">
+      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    </a>
+    <a href="https://www.facebook.com/lenguajecompa">
+      <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
     </a>
   </p>
   <p><em>English below · <a href="#versión-en-español">Versión en español aquí</a></em></p>
@@ -99,7 +105,7 @@ I am a versatile **Senior Software Engineer** with over **15 years of experience
 
 - 👽 **Open-source & Linux advocate:** Deeply passionate about open-source culture and the Linux ecosystem.
 - 🎓 **IT outreach & education:** I deliver courses and workshops at universities on the technologies the industry actually uses today, helping students prepare for the job market.
-- 💬 **Community building:** I run a Slack community connecting IT enthusiasts, alumni, and students from my workshops: [plataformasoperativas.slack.com](https://plataformasoperativas.slack.com).
+- 📱 **Content creator — [lenguajeCompa](https://www.tiktok.com/@lenguajecompa):** I break down IT concepts and industry technologies for the Spanish-speaking community on **[TikTok](https://www.tiktok.com/@lenguajecompa)**, **[Instagram](https://www.instagram.com/lenguajecompa)** and **[Facebook](https://www.facebook.com/lenguajecompa)**.
 - 🧩 **Off the keyboard:** Cult and art cinema, chess, embroidery, and the occasional round of League of Legends.
 
 ---
@@ -146,7 +152,7 @@ Soy un **Ingeniero de Software Senior** versátil con más de **15 años de expe
 
 - 👽 **Open-source & Linux:** Apasionado del open-source y el ecosistema Linux.
 - 🎓 **Divulgación de TI:** Imparto cursos y talleres en universidades sobre las tecnologías que se usan hoy en la industria, preparando a los estudiantes para el mundo laboral.
-- 💬 **Comunidad:** Llevo un Slack para conectar entusiastas de TI, ex alumnos y asistentes a mis cursos: [plataformasoperativas.slack.com](https://plataformasoperativas.slack.com).
+- 📱 **Creador de contenido — [lenguajeCompa](https://www.tiktok.com/@lenguajecompa):** Divulgo conceptos de IT y tecnologías de la industria en **[TikTok](https://www.tiktok.com/@lenguajecompa)**, **[Instagram](https://www.instagram.com/lenguajecompa)** y **[Facebook](https://www.facebook.com/lenguajecompa)**.
 - 🧩 **Fuera del teclado:** Cine de culto y de arte, ajedrez, bordado y alguna que otra partida de League of Legends.
 
 ## 📫 Encuéntrame
@@ -158,7 +164,13 @@ Soy un **Ingeniero de Software Senior** versátil con más de **15 años de expe
   <a href="mailto:Daniel.Rojas.Artiaga@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://twitter.com/l20j45">
-    <img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
+  <a href="https://www.tiktok.com/@lenguajecompa">
+    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
+  </a>
+  <a href="https://www.instagram.com/lenguajecompa">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://www.facebook.com/lenguajecompa">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
   </a>
 </p>
