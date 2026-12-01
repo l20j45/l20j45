@@ -8,7 +8,11 @@
     <a href="mailto:Daniel.Rojas.Artiaga@gmail.com">
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
+    <a href="https://twitter.com/l20j45">
+      <img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
+    </a>
   </p>
+  <p><em>English below · <a href="#versión-en-español">Versión en español aquí</a></em></p>
 </div>
 
 <br />
@@ -91,6 +95,15 @@ I am a versatile **Senior Software Engineer** with over **15 years of experience
 
 ---
 
+## 🤝 Beyond Code
+
+- 👽 **Open-source & Linux advocate:** Deeply passionate about open-source culture and the Linux ecosystem.
+- 🎓 **IT outreach & education:** I deliver courses and workshops at universities on the technologies the industry actually uses today, helping students prepare for the job market.
+- 💬 **Community building:** I run a Slack community connecting IT enthusiasts, alumni, and students from my workshops: [plataformasoperativas.slack.com](https://plataformasoperativas.slack.com).
+- 🧩 **Off the keyboard:** Cult and art cinema, chess, embroidery, and the occasional round of League of Legends.
+
+---
+
 ## 📊 GitHub Metrics
 <div align="center">
   <table border="0">
@@ -104,3 +117,48 @@ I am a versatile **Senior Software Engineer** with over **15 years of experience
     </tr>
   </table>
 </div>
+
+---
+
+# Versión en español
+
+<div align="center">
+  <h3>Daniel Alejandro Rojas Artiaga · Ingeniero FullStack Senior & Especialista DevOps</h3>
+</div>
+
+## 👨‍💻 Sobre mí
+Soy un **Ingeniero de Software Senior** versátil con más de **15 años de experiencia** en el mundo de TI. Tengo una visión integral de los ecosistemas corporativos, uniendo ingeniería de software de alto rendimiento, ciberseguridad y operaciones globales.
+
+- 🌍 **Experiencia global:** Colaboración comprobada con equipos multidisciplinarios de ingeniería en **India, China, Estados Unidos y Alemania**.
+- 🛠️ **Sistemas críticos:** Orquestación de migraciones a la nube a gran escala y optimización de aplicaciones para **más de 10,000 usuarios globales**.
+- 🎓 **Mentoría:** Apasionado por compartir conocimiento, como instructor universitario y líder de talleres técnicos.
+
+## 🚀 Experiencia destacada
+
+| Área | Logro |
+|---|---|
+| ☁️ **Arquitectura Cloud & Migración** | Transición arquitectónica de aplicaciones críticas heredadas a <b>AWS</b> con <b>Docker</b>, estandarizando entornos operativos en centros manufactureros globales. |
+| 📊 **ERP Empresarial & Automatización** | Herramientas de reportes dinámicos, lógica de negocio y pipelines con <b>Python</b> para lograr el 100% de integridad de datos en migraciones de bases de datos. |
+| ⚡ **Ingeniería de Rendimiento** | Refactorización de módulos frontend legacy con <b>Angular/JSP</b>, mejorando notablemente la respuesta de la UI y la disponibilidad de datos para equipos distribuidos globalmente. |
+| 🔒 **Gobernanza TI & Seguridad** | Sistemas centralizados de control de activos, monitoreo de servidores (LAMP/PandoraFMS) y control de acceso físico vinculado a protocolos de red seguros. |
+
+## 🤝 Más allá del código
+
+- 👽 **Open-source & Linux:** Apasionado del open-source y el ecosistema Linux.
+- 🎓 **Divulgación de TI:** Imparto cursos y talleres en universidades sobre las tecnologías que se usan hoy en la industria, preparando a los estudiantes para el mundo laboral.
+- 💬 **Comunidad:** Llevo un Slack para conectar entusiastas de TI, ex alumnos y asistentes a mis cursos: [plataformasoperativas.slack.com](https://plataformasoperativas.slack.com).
+- 🧩 **Fuera del teclado:** Cine de culto y de arte, ajedrez, bordado y alguna que otra partida de League of Legends.
+
+## 📫 Encuéntrame
+
+<p>
+  <a href="https://www.linkedin.com/in/danielrojasgdl/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:Daniel.Rojas.Artiaga@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://twitter.com/l20j45">
+    <img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
+  </a>
+</p>
