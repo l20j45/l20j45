@@ -109,10 +109,10 @@ I am a versatile **Senior Software Engineer** with over **15 years of experience
   <table border="0">
     <tr>
       <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=l20j45&show_icons=true&theme=tokyonight&count_private=true" alt="Daniel's GitHub Stats" />
+        <img src="https://github-readme-stats-one-bice.vercel.app/api?username=l20j45&show_icons=true&theme=tokyonight&include_all_commits=true" alt="Daniel's GitHub Stats" />
       </td>
       <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=l20j45&layout=compact&theme=tokyonight" alt="Top Languages" />
+        <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=l20j45&layout=compact&theme=tokyonight" alt="Top Languages" />
       </td>
     </tr>
   </table>
