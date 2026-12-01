@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="assets/banner.svg" alt="Daniel Rojas — Senior FullStack Engineer &amp; DevOps Specialist" width="100%" />
+</div>
+
+<div align="center">
   <h1>Hi ⚡ I'm Daniel Alejandro Rojas Artiaga</h1>
   <h3>Senior FullStack Engineer & DevOps Specialist</h3>
   <p align="center">

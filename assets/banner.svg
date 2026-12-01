@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#16161e"/>
+      <stop offset=".55" stop-color="#1a1f35"/>
+      <stop offset="1" stop-color="#242a4a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7aa2f7"/>
+      <stop offset=".5" stop-color="#bb9af7"/>
+      <stop offset="1" stop-color="#9ece6a"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7aa2f7" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#bb9af7" stop-opacity=".08"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9ece6a" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#7aa2f7" stop-opacity=".16"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#7aa2f7" fill-opacity=".07"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <rect width="1280" height="320" fill="url(#dots)"/>
+
+  <!-- decorative waves -->
+  <path d="M0 258 C 220 218 420 292 640 262 C 860 232 1060 288 1280 250 L 1280 320 L 0 320 Z" fill="url(#wave1)"/>
+  <path d="M0 288 C 240 258 460 314 700 288 C 940 262 1100 310 1280 284 L 1280 320 L 0 320 Z" fill="url(#wave2)"/>
+
+  <!-- left code decoration -->
+  <text x="64" y="150" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="56" fill="#7aa2f7" fill-opacity=".55">{ }</text>
+  <text x="60" y="216" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" fill="#9ece6a" fill-opacity=".65">#!/usr/bin/env daniel</text>
+
+  <!-- main text -->
+  <text x="330" y="140" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="#e2e6f0" letter-spacing="1">Daniel Rojas</text>
+  <text x="334" y="192" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="500" fill="#7aa2f7">Senior FullStack Engineer &amp; DevOps Specialist</text>
+
+  <!-- accent underline -->
+  <rect x="334" y="212" width="220" height="5" rx="2.5" fill="url(#accent)"/>
+
+  <!-- footer chips -->
+  <text x="334" y="254" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#9aa5ce">🎓 IT educator &amp; mentor</text>
+  <text x="640" y="254" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#9aa5ce">📱 lenguajeCompa · TikTok / Instagram / Facebook</text>
+</svg>
